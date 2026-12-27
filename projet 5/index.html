@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre - Feuille - Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="conteneur">
+    <h1>Pierre - Feuille - Ciseaux</h1>
+    <p class="regle">Le premier à 5 points gagne la partie !</p>
+
+    <div class="scores">
+      <div class="score">
+        <p>Joueur</p>
+        <p id="score-joueur" class="chiffre">0</p>
+      </div>
+      <div class="score">
+        <p>Ordinateur</p>
+        <p id="score-ordi" class="chiffre">0</p>
+      </div>
+    </div>
+
+    <p class="consigne">Faites votre choix :</p>
+    <div class="choix">
+      <button class="btn-choix" data-choix="pierre">
+        <span class="emoji">&#9994;</span>
+        Pierre
+      </button>
+      <button class="btn-choix" data-choix="feuille">
+        <span class="emoji">&#9995;</span>
+        Feuille
+      </button>
+      <button class="btn-choix" data-choix="ciseaux">
+        <span class="emoji">&#9996;</span>
+        Ciseaux
+      </button>
+    </div>
+    <div class="manche">
+      <div>
+        <p class="etiquette">Vous</p>
+        <p id="main-joueur" class="main">?</p>
+      </div>
+      <p class="vs">VS</p>
+      <div>
+        <p class="etiquette">Ordinateur</p>
+        <p id="main-ordi" class="main">?</p>
+      </div>
+    </div>
+
+    <p id="resultat" class="resultat">À vous de jouer !</p>
+
+    <button id="btn-reset" class="btn-reset">Réinitialiser</button>
+
+    <h2>Historique</h2>
+    <ul id="historique" class="historique"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

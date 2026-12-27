@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Portfolio | Mohamed Nour Belghith</title>
+    <link rel="stylesheet" href="portfolio.css">
+    <script src="portfolio.js"></script>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav class="nav">
+        <h2>MonPortfolio</h2>
+
+        <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#formation">Formation</a></li>
+            <li><a href="#experiences">Expériences</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeBtn">🌙</button>
+    </nav>
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="accueil">
+        <div class="presentation">
+            <h1>Bonjour, je suis <span>Mohamed Nour Belghith</span></h1>
+
+            <h3>Étudiant en 2ème année BIS à l'ESEN</h3>
+
+            <p>
+                Je suis un étudiant motivé et dynamique,
+                intéressé par l'informatique, le management
+                et les nouvelles technologies.
+                J'aime apprendre, travailler en équipe
+                et développer mes compétences.
+            </p>
+
+            <a href="#contact" class="btn">Me contacter</a>
+        </div>
+
+        <div class="photo">
+            <img src="noor.png" alt="Photo de Mohamed Nour Belghith">
+        </div>
+    </section>
+
+    <!-- FORMATION -->
+    <section id="formation">
+        <h2 class="titre">Ma Formation</h2>
+
+        <div class="card">
+            <h3>École Supérieure d'Économie Numérique (ESEN)</h3>
+            <p>2ème année Business Information Systems (BIS)</p>
+            <p>Université de Manouba</p>
+        </div>
+    </section>
+
+    <!-- EXPERIENCES -->
+    <section id="experiences">
+        <h2 class="titre">Expériences et Stages</h2>
+
+        <div class="card">
+            <h3>Projets universitaires</h3>
+            <p>
+                Participation à des travaux de groupe
+                et réalisation de projets académiques.
+            </p>
+            <p>
+                Développement de compétences en communication,
+                organisation et travail en équipe.
+            </p>
+        </div>
+
+        <p class="note">
+            Aucun stage professionnel renseigné pour le moment.
+        </p>
+    </section>
+
+    <!-- COMPETENCES -->
+    <section id="competences">
+        <h2 class="titre">Mes Compétences</h2>
+
+        <div class="competences-container">
+
+            <div class="card">
+                <h3>Compétences techniques</h3>
+
+                <p>HTML</p>
+                <div class="progress">
+                    <div class="bar" data-width="60%"></div>
+                </div>
+
+                <p>CSS</p>
+                <div class="progress">
+                    <div class="bar" data-width="50%"></div>
+                </div>
+
+                <p>Word / PowerPoint / Excel</p>
+                <div class="progress">
+                    <div class="bar" data-width="70%"></div>
+                </div>
+
+                <p>Java</p>
+                <div class="progress">
+                    <div class="bar" data-width="40%"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3>Compétences personnelles</h3>
+                <ul>
+                    <li>Travail en équipe</li>
+                    <li>Communication</li>
+                    <li>Capacité d'apprentissage</li>
+                    <li>Organisation</li>
+                    <li>Motivation</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section id="projets">
+        <h2 class="titre">Mes Projets</h2>
+
+        <div class="projet">
+
+            <div class="card">
+                <h3>D'CLICK</h3>
+                <p>
+                    Projet universitaire : plateforme
+                    d'orientation permettant aux utilisateurs
+                    de découvrir leurs compétences et
+                    de choisir leur parcours.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Stu'z</h3>
+                <p>
+                    Idée de projet entrepreneurial :
+                    création d'un espace de loisirs,
+                    de travail et de détente destiné
+                    aux étudiants.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Portfolio personnel</h3>
+                <p>
+                    Création d'un site web personnel
+                    avec HTML, CSS et JavaScript.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+        <h2 class="titre">Contactez-moi</h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="nom" placeholder="Votre nom">
+
+            <input type="email" id="email" placeholder="Votre adresse email">
+
+            <textarea id="message" placeholder="Votre message"></textarea>
+
+            <button type="submit" class="btn">Envoyer</button>
+
+            <p id="resultat"></p>
+
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Mohamed Nour Belghith - Mon Portfolio</p>
+    </footer>
+
+    <button id="topBtn">↑</button>
+
+
+</body>
+</html>

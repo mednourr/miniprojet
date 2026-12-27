@@ -1,0 +1,196 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f3e9f7;
+  padding: 30px 15px;
+}
+
+.conteneur {
+  max-width: 520px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+h1 {
+  color: #6a2c82;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #6a2c82;
+  margin: 25px 0 10px;
+  font-size: 20px;
+}
+
+.regle {
+  color: #777;
+  margin-bottom: 20px;
+}
+
+.scores {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 25px;
+}
+
+.score {
+  background-color: #f3e9f7;
+  padding: 10px 30px;
+  border-radius: 8px;
+}
+
+.chiffre {
+  font-size: 36px;
+  font-weight: bold;
+  color: #6a2c82;
+}
+
+.chiffre.rebond {
+  animation: rebond 0.4s;
+}
+
+@keyframes rebond {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.5); }
+  100% { transform: scale(1); }
+}
+
+.consigne {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.choix {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.btn-choix {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 18px;
+  font-size: 16px;
+  background-color: white;
+  border: 2px solid #6a2c82;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+.btn-choix .emoji {
+  font-size: 40px;
+}
+
+.btn-choix:hover {
+  background-color: #f3e9f7;
+  transform: scale(1.1);
+}
+
+.btn-choix:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.manche {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 15px;
+}
+
+.etiquette {
+  color: #777;
+  font-size: 14px;
+}
+
+.main {
+  font-size: 60px;
+}
+
+.main.secoue {
+  animation: secouer 0.5s;
+}
+
+@keyframes secouer {
+  0%   { transform: translateY(0); }
+  25%  { transform: translateY(-15px); }
+  50%  { transform: translateY(0); }
+  75%  { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+.vs {
+  font-weight: bold;
+  color: #999;
+}
+
+.resultat {
+  font-size: 20px;
+  font-weight: bold;
+  min-height: 30px;
+  margin-bottom: 15px;
+}
+
+.resultat.gagne  { color: #2e8b57; }
+.resultat.perdu  { color: #d9534f; }
+.resultat.egalite { color: #777; }
+
+.btn-reset {
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color: #6a2c82;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn-reset:hover {
+  background-color: #4e1f61;
+}
+
+.historique {
+  list-style: none;
+  text-align: left;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.historique li {
+  padding: 6px 10px;
+  border-bottom: 1px solid #eee;
+  font-size: 15px;
+}
+
+.historique li.gagne  { border-left: 4px solid #2e8b57; }
+.historique li.perdu  { border-left: 4px solid #d9534f; }
+.historique li.egalite { border-left: 4px solid #aaa; }
+
+@media (max-width: 480px) {
+  .choix {
+    gap: 8px;
+  }
+  .btn-choix {
+    padding: 10px 10px;
+    font-size: 14px;
+  }
+  .scores {
+    gap: 15px;
+  }
+}
